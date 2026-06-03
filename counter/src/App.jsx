@@ -7,10 +7,19 @@ function App() {
 
   function increase(){
     setCount(count+1)
+    if(count===20){
+      setCount(20)
+    }
 
   }
   function decrease(){
+
     setCount(count-1)
+    if(count===0){
+      setCount(0)
+
+    }
+
   }
 
 
